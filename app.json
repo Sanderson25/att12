@@ -2,6 +2,11 @@
   "expo": {
     "name": "myproject",
     "slug": "myproject",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "87898a00-8013-4615-9b3a-c0f70bccc866"
+      }
+    }
   }
 }
